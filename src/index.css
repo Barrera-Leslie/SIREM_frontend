@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0b3190;
+  --color-accent: #c99a0e;
+  --color-fondo: #eff0f5;
+
+  --shadow-sombra: 0px 4px 8px 0px rgba(0, 0, 0, 0.1);
+}
