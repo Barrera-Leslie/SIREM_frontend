@@ -9,6 +9,9 @@ const TONO_POR_ESTADO = {
     'Degradado': 'warn',
     'No aplica': 'neutral',
     'Sin resultado': 'neutral',
+    'OK': 'ok',
+    'Falla': 'error',
+    'Lento': 'warn',
 }
 
 function Etiqueta({ texto, ancho = '' }) {
