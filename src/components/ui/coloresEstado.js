@@ -3,19 +3,19 @@
 
 export const TONOS = {
     ok: {
-        fondo: 'bg-[#2F9F5E]/25',
+        fondo: 'bg-[#2F9F5E]/32',
         texto: 'text-[#2F9F5E]',
         borde: 'border-[#2F9F5E]',
         barra: 'bg-[#2F9F5E]',
     },
     error: {
-        fondo: 'bg-[#CE2828]/25',
+        fondo: 'bg-[#CE2828]/32',
         texto: 'text-[#CE2828]',
         borde: 'border-[#CE2828]',
         barra: 'bg-[#CE2828]',
     },
     warn: {
-        fondo: 'bg-[#E1B627]/25',
+        fondo: 'bg-[#E1B627]/32',
         texto: 'text-[#C49E0D]',
         borde: 'border-[#C49E0D]',
         barra: 'bg-[#C49E0D]',
